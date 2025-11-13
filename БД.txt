@@ -1,0 +1,297 @@
+Придумать связи: 
+1.  **Сотрудники (Employees)**
+    *   EmployeeID (Первичный ключ - PK)
+    *   ПолноеИмя (FullName)
+    *   Пароль (Password)
+    *   Роль (Role) (например, "Администратор", "Продавец")
+
+2.  **Поставщики (Suppliers)**
+    *   SupplierID (Первичный ключ - PK)
+    *   Название (Name)
+    *   КонтактнаяИнформация (ContactInfo)
+
+3.  **Часы (Watches)**
+    *   WatchID (Первичный ключ - PK)
+    *   Бренд (Brand)
+    *   Модель (Model)
+    *   Цена (Price)
+    *   КоличествоНаСкладе (QuantityInStock)
+    *   Описание (Description)
+
+4.  **Поставки (Deliveries)**
+    *   DeliveryID (Первичный ключ - PK)
+    *   SupplierID (Внешний ключ - FK)
+    *   ДатаПоставки (DeliveryDate)
+    *   EmployeeID (Внешний ключ - FK, кто оформил)
+    *   ОбщаяСумма (TotalAmount)
+
+5.  **Детали поставки (DeliveryDetails)**
+    *   DeliveryDetailID (Первичный ключ - PK)
+    *   DeliveryID (Внешний ключ - FK)
+    *   WatchID (Внешний ключ - FK)
+    *   Количество (Quantity)
+    *   ЦенаЗаЕдиницу (UnitPrice)
+
+6.  **Продажи (Sales)**
+    *   SaleID (Первичный ключ - PK)
+    *   EmployeeID (Внешний ключ - FK, кто оформил)
+    *   ДатаПродажи (SaleDate)
+    *   ОбщаяСумма (TotalAmount)
+
+7.  **Детали продажи (SaleDetails)**
+    *   SaleDetailID (Первичный ключ - PK)
+    *   SaleID (Внешний ключ - FK)
+    *   WatchID (Внешний ключ - FK)
+    *   Количество (Quantity)
+    *   ЦенаЗаЕдиницу (UnitPrice)
+Отличная структура базы данных! Вот рекомендуемые связи между таблицами, основанные на ваших сущностях.
+
+Основные связи (One-to-Many / Один-ко-многим)
+Поставщики (1) ---> (Поставки) (М)
+
+Связь: Один Поставщик может иметь много Поставок.
+
+Реализация: Поле SupplierID в таблице Поставки является внешним ключом (FK), который ссылается на SupplierID в таблице Поставщики.
+
+Сотрудники (1) ---> (Поставки) (М)
+
+Связь: Один Сотрудник может оформить много Поставок.
+
+Реализация: Поле EmployeeID в таблице Поставки является внешним ключом (FK), который ссылается на EmployeeID в таблице Сотрудники.
+
+Сотрудники (1) ---> (Продажи) (М)
+
+Связь: Один Сотрудник может оформить много Продаж.
+
+Реализация: Поле EmployeeID в таблице Продажи является внешним ключом (FK), который ссылается на EmployeeID в таблице Сотрудники.
+
+Поставки (1) ---> (Детали поставки) (М)
+
+Связь: Одна Поставка может содержать много позиций (Деталей поставки).
+
+Реализация: Поле DeliveryID в таблице Детали поставки является внешним ключом (FK), который ссылается на DeliveryID в таблице Поставки.
+
+Продажи (1) ---> (Детали продажи) (М)
+
+Связь: Одна Продажа может содержать много позиций (Деталей продажи).
+
+Реализация: Поле SaleID в таблице Детали продажи является внешним ключом (FK), который ссылается на SaleID в таблице Продажи.
+
+Часы (1) ---> (Детали поставки) (М)
+
+Связь: Одни и те же Часы могут присутствовать во многих Деталях поставки (поставлялись много раз).
+
+Реализация: Поле WatchID в таблице Детали поставки является внешним ключом (FK), который ссылается на WatchID в таблице Часы.
+
+Часы (1) ---> (Детали продажи) (М)
+
+Связь: Одни и те же Часы могут присутствовать во многих Деталях продажи (продавались много раз).
+
+Реализация: Поле WatchID в таблице Детали продажи является внешним ключом (FK), который ссылается на WatchID в таблице Часы.
+
+
+
+
+
+-- Таблица Сотрудники
+CREATE TABLE Employees (
+    EmployeeID SERIAL PRIMARY KEY,
+    FullName VARCHAR(100) NOT NULL,
+    Password VARCHAR(255) NOT NULL,
+    Role VARCHAR(50) NOT NULL CHECK (Role IN ('Администратор', 'Продавец'))
+);
+
+-- Таблица Поставщики
+CREATE TABLE Suppliers (
+    SupplierID SERIAL PRIMARY KEY,
+    Name VARCHAR(100) NOT NULL,
+    ContactInfo TEXT
+);
+
+-- Таблица Часы
+CREATE TABLE Watches (
+    WatchID SERIAL PRIMARY KEY,
+    Brand VARCHAR(50) NOT NULL,
+    Model VARCHAR(50) NOT NULL,
+    Price DECIMAL(10, 2) NOT NULL CHECK (Price >= 0),
+    QuantityInStock INTEGER NOT NULL CHECK (QuantityInStock >= 0) DEFAULT 0,
+    Description TEXT
+);
+
+-- Таблица Поставки
+CREATE TABLE Deliveries (
+    DeliveryID SERIAL PRIMARY KEY,
+    SupplierID INTEGER NOT NULL,
+    DeliveryDate DATE NOT NULL DEFAULT CURRENT_DATE,
+    EmployeeID INTEGER NOT NULL,
+    TotalAmount DECIMAL(15, 2) NOT NULL CHECK (TotalAmount >= 0) DEFAULT 0,
+    FOREIGN KEY (SupplierID) REFERENCES Suppliers(SupplierID) ON DELETE RESTRICT,
+    FOREIGN KEY (EmployeeID) REFERENCES Employees(EmployeeID) ON DELETE RESTRICT
+);
+
+-- Таблица Детали поставки
+CREATE TABLE DeliveryDetails (
+    DeliveryDetailID SERIAL PRIMARY KEY,
+    DeliveryID INTEGER NOT NULL,
+    WatchID INTEGER NOT NULL,
+    Quantity INTEGER NOT NULL CHECK (Quantity > 0),
+    UnitPrice DECIMAL(10, 2) NOT NULL CHECK (UnitPrice >= 0),
+    FOREIGN KEY (DeliveryID) REFERENCES Deliveries(DeliveryID) ON DELETE CASCADE,
+    FOREIGN KEY (WatchID) REFERENCES Watches(WatchID) ON DELETE CASCADE,
+    UNIQUE (DeliveryID, WatchID) -- Одна позиция часов в одной поставке
+);
+
+-- Таблица Продажи
+CREATE TABLE Sales (
+    SaleID SERIAL PRIMARY KEY,
+    EmployeeID INTEGER NOT NULL,
+    SaleDate DATE NOT NULL DEFAULT CURRENT_DATE,
+    TotalAmount DECIMAL(15, 2) NOT NULL CHECK (TotalAmount >= 0) DEFAULT 0,
+    FOREIGN KEY (EmployeeID) REFERENCES Employees(EmployeeID) ON DELETE RESTRICT
+);
+
+-- Таблица Детали продажи
+CREATE TABLE SaleDetails (
+    SaleDetailID SERIAL PRIMARY KEY,
+    SaleID INTEGER NOT NULL,
+    WatchID INTEGER NOT NULL,
+    Quantity INTEGER NOT NULL CHECK (Quantity > 0),
+    UnitPrice DECIMAL(10, 2) NOT NULL CHECK (UnitPrice >= 0),
+    FOREIGN KEY (SaleID) REFERENCES Sales(SaleID) ON DELETE CASCADE,
+    FOREIGN KEY (WatchID) REFERENCES Watches(WatchID) ON DELETE RESTRICT,
+    UNIQUE (SaleID, WatchID) -- Одна позиция часов в одной продаже
+);
+
+-- Создание индексов для улучшения производительности
+CREATE INDEX idx_deliveries_supplier_id ON Deliveries(SupplierID);
+CREATE INDEX idx_deliveries_employee_id ON Deliveries(EmployeeID);
+CREATE INDEX idx_deliveries_date ON Deliveries(DeliveryDate);
+
+CREATE INDEX idx_delivery_details_delivery_id ON DeliveryDetails(DeliveryID);
+CREATE INDEX idx_delivery_details_watch_id ON DeliveryDetails(WatchID);
+
+CREATE INDEX idx_sales_employee_id ON Sales(EmployeeID);
+CREATE INDEX idx_sales_date ON Sales(SaleDate);
+
+CREATE INDEX idx_sale_details_sale_id ON SaleDetails(SaleID);
+CREATE INDEX idx_sale_details_watch_id ON SaleDetails(WatchID);
+
+CREATE INDEX idx_watches_brand_model ON Watches(Brand, Model);
+
+-- Комментарии к таблицам и полям
+COMMENT ON TABLE Employees IS 'Таблица сотрудников магазина';
+COMMENT ON COLUMN Employees.Role IS 'Роль сотрудника: Администратор или Продавец';
+
+COMMENT ON TABLE Suppliers IS 'Таблица поставщиков часов';
+COMMENT ON TABLE Watches IS 'Таблица каталога часов';
+
+COMMENT ON TABLE Deliveries IS 'Таблица поставок от поставщиков';
+COMMENT ON COLUMN Deliveries.TotalAmount IS 'Общая сумма поставки (вычисляемое поле)';
+
+COMMENT ON TABLE DeliveryDetails IS 'Детали поставки (позиции товаров)';
+COMMENT ON COLUMN DeliveryDetails.UnitPrice IS 'Цена за единицу при закупке';
+
+COMMENT ON TABLE Sales IS 'Таблица продаж';
+COMMENT ON COLUMN Sales.TotalAmount IS 'Общая сумма продажи (вычисляемое поле)';
+
+COMMENT ON TABLE SaleDetails IS 'Детали продажи (позиции товаров)';
+COMMENT ON COLUMN SaleDetails.UnitPrice IS 'Цена за единицу при продаже';
+
+
+
+
+
+-- Заполнение таблицы Сотрудники
+INSERT INTO Employees (FullName, Password, Role) VALUES
+('Иванов Александр Сергеевич', '1', 'Администратор'),
+('Петрова Мария Ивановна', '1', 'Продавец'),
+('Сидоров Дмитрий Петрович', '1', 'Продавец'),
+('Козлова Анна Владимировна', '1', 'Администратор'),
+('Федоров Сергей Николаевич', '1', 'Продавец'),
+('Морозова Екатерина Андреевна', '1', 'Продавец'),
+('Николаев Алексей Дмитриевич', '1', 'Администратор'),
+('Орлова Ольга Сергеевна', '1', 'Продавец'),
+('Васильев Игорь Викторович', '1', 'Продавец'),
+('Смирнова Татьяна Павловна', '1', 'Администратор');
+
+-- Заполнение таблицы Поставщики
+INSERT INTO Suppliers (Name, ContactInfo) VALUES
+('Luxury Watches GmbH', 'Германия, г. Мюнхен, тел.: +49 89 1234567'),
+('Swiss Timepieces SA', 'Швейцария, г. Цюрих, тел.: +41 44 7654321'),
+('Precision Mechanics Ltd', 'Япония, г. Токио, тел.: +81 3 9876543'),
+('Elegant Time Corp', 'Италия, г. Милан, тел.: +39 02 4567890'),
+('Royal Chronometers', 'Великобритания, г. Лондон, тел.: +44 20 3456789'),
+('German Engineering GmbH', 'Германия, г. Берлин, тел.: +49 30 2345678'),
+('Swiss Craftsmanship AG', 'Швейцария, г. Женева, тел.: +41 22 8765432'),
+('Asian Precision Co', 'Южная Корея, г. Сеул, тел.: +82 2 5678901'),
+('Italian Design SRL', 'Италия, г. Рим, тел.: +39 06 3456789'),
+('French Elegance SAS', 'Франция, г. Париж, тел.: +33 1 45678901');
+
+-- Заполнение таблицы Часы (цены в рублях)
+INSERT INTO Watches (Brand, Model, Price, QuantityInStock, Description) VALUES
+('Rolex', 'Submariner', 850000.00, 5, 'Легендарные дайверские часы с автоподзаводом'),
+('Omega', 'Seamaster', 520000.00, 8, 'Водолазные часы с коаксиальным механизмом'),
+('Tag Heuer', 'Carrera', 450000.00, 12, 'Спортивные хронографы с наследием автогонок'),
+('Patek Philippe', 'Nautilus', 3500000.00, 2, 'Элитные часы с уникальным дизайном'),
+('Audemars Piguet', 'Royal Oak', 2800000.00, 3, 'Культовые часы с октагональным bezel'),
+('Cartier', 'Tank', 650000.00, 10, 'Классические прямоугольные часы'),
+('Breitling', 'Navitimer', 750000.00, 6, 'Авиационные хронографы с логарифмической линейкой'),
+('IWC', 'Portugieser', 1200000.00, 4, 'Морские хронометры с большим циферблатом'),
+('Longines', 'HydroConquest', 180000.00, 15, 'Доступные дайверские часы'),
+('Tissot', 'Le Locle', 90000.00, 20, 'Элегантные классические часы швейцарского производства');
+
+-- Заполнение таблицы Поставки (суммы в рублях)
+INSERT INTO Deliveries (SupplierID, DeliveryDate, EmployeeID, TotalAmount) VALUES
+(1, '2024-01-15', 1, 8500000.00),
+(2, '2024-01-20', 4, 6240000.00),
+(3, '2024-02-01', 7, 10800000.00),
+(4, '2024-02-10', 1, 14000000.00),
+(5, '2024-02-15', 4, 16800000.00),
+(6, '2024-03-01', 7, 4500000.00),
+(7, '2024-03-10', 1, 7800000.00),
+(8, '2024-03-20', 4, 5400000.00),
+(9, '2024-04-01', 7, 10400000.00),
+(10, '2024-04-15', 1, 3600000.00);
+
+-- Заполнение таблицы Детали поставки (цены закупки в рублях)
+INSERT INTO DeliveryDetails (DeliveryID, WatchID, Quantity, UnitPrice) VALUES
+(1, 1, 5, 700000.00),
+(1, 2, 3, 500000.00),
+(2, 3, 6, 380000.00),
+(2, 4, 1, 3000000.00),
+(3, 5, 2, 2500000.00),
+(3, 6, 4, 550000.00),
+(4, 7, 3, 650000.00),
+(4, 8, 2, 1000000.00),
+(5, 9, 8, 150000.00),
+(5, 10, 10, 80000.00);
+
+-- Заполнение таблицы Продажи (суммы в рублях)
+INSERT INTO Sales (EmployeeID, SaleDate, TotalAmount) VALUES
+(2, '2024-01-16', 850000.00),
+(3, '2024-01-18', 1040000.00),
+(5, '2024-02-02', 3500000.00),
+(6, '2024-02-12', 1400000.00),
+(8, '2024-02-16', 5600000.00),
+(9, '2024-03-02', 900000.00),
+(2, '2024-03-12', 2400000.00),
+(3, '2024-03-22', 1350000.00),
+(5, '2024-04-02', 2600000.00),
+(6, '2024-04-16', 360000.00);
+
+-- Заполнение таблицы Детали продажи (UnitPrice берется из таблицы Watches)
+INSERT INTO SaleDetails (SaleID, WatchID, Quantity, UnitPrice) VALUES
+(1, 1, 1, (SELECT Price FROM Watches WHERE WatchID = 1)),
+(2, 2, 2, (SELECT Price FROM Watches WHERE WatchID = 2)),
+(3, 4, 1, (SELECT Price FROM Watches WHERE WatchID = 4)),
+(4, 3, 2, (SELECT Price FROM Watches WHERE WatchID = 3)),
+(4, 6, 1, (SELECT Price FROM Watches WHERE WatchID = 6)),
+(5, 5, 2, (SELECT Price FROM Watches WHERE WatchID = 5)),
+(6, 10, 4, (SELECT Price FROM Watches WHERE WatchID = 10)),
+(6, 9, 3, (SELECT Price FROM Watches WHERE WatchID = 9)),
+(7, 8, 2, (SELECT Price FROM Watches WHERE WatchID = 8)),
+(8, 7, 2, (SELECT Price FROM Watches WHERE WatchID = 7)),
+(8, 2, 1, (SELECT Price FROM Watches WHERE WatchID = 2)),
+(9, 3, 3, (SELECT Price FROM Watches WHERE WatchID = 3)),
+(9, 6, 2, (SELECT Price FROM Watches WHERE WatchID = 6)),
+(10, 10, 4, (SELECT Price FROM Watches WHERE WatchID = 10));

@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ACER\\Desktop\\WFA_for_WristWatchesSellingShop\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{EE1204AD-2982-4AA6-86C9-EBB60202B5C6}|WFA_for_WristWatchesSellingShop.csproj|c:\\users\\acer\\desktop\\wfa_for_wristwatchessellingshop\\\u043E\u0444\u043E\u0440\u043C\u043B\u0435\u043D\u0438\u0435 \u0432\u043E\u0437\u0432\u0440\u0430\u0442\u0430.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EE1204AD-2982-4AA6-86C9-EBB60202B5C6}|WFA_for_WristWatchesSellingShop.csproj|solutionrelative:\u043E\u0444\u043E\u0440\u043C\u043B\u0435\u043D\u0438\u0435 \u0432\u043E\u0437\u0432\u0440\u0430\u0442\u0430.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE1204AD-2982-4AA6-86C9-EBB60202B5C6}|WFA_for_WristWatchesSellingShop.csproj|c:\\users\\acer\\desktop\\wfa_for_wristwatchessellingshop\\\u043F\u0440\u0435\u0434\u0441\u0442\u0430\u0432\u043B\u0435\u043D\u0438\u0435 \u0437\u0430\u043F\u0438\u0441\u0435\u0439 \u0447\u0430\u0441\u043E\u0432 \u0432 \u0431\u0434 \u0434\u043B\u044F \u043F\u0440\u043E\u0434\u0430\u0432\u0446\u0430.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EE1204AD-2982-4AA6-86C9-EBB60202B5C6}|WFA_for_WristWatchesSellingShop.csproj|solutionrelative:\u043F\u0440\u0435\u0434\u0441\u0442\u0430\u0432\u043B\u0435\u043D\u0438\u0435 \u0437\u0430\u043F\u0438\u0441\u0435\u0439 \u0447\u0430\u0441\u043E\u0432 \u0432 \u0431\u0434 \u0434\u043B\u044F \u043F\u0440\u043E\u0434\u0430\u0432\u0446\u0430.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 100,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "\u041F\u0440\u0435\u0434\u0441\u0442\u0430\u0432\u043B\u0435\u043D\u0438\u0435 \u0437\u0430\u043F\u0438\u0441\u0435\u0439 \u0447\u0430\u0441\u043E\u0432 \u0432 \u0431\u0434 \u0434\u043B\u044F \u043F\u0440\u043E\u0434\u0430\u0432\u0446\u0430.cs",
+              "DocumentMoniker": "C:\\Users\\ACER\\Desktop\\WFA_for_WristWatchesSellingShop\\\u041F\u0440\u0435\u0434\u0441\u0442\u0430\u0432\u043B\u0435\u043D\u0438\u0435 \u0437\u0430\u043F\u0438\u0441\u0435\u0439 \u0447\u0430\u0441\u043E\u0432 \u0432 \u0431\u0434 \u0434\u043B\u044F \u043F\u0440\u043E\u0434\u0430\u0432\u0446\u0430.cs",
+              "RelativeDocumentMoniker": "\u041F\u0440\u0435\u0434\u0441\u0442\u0430\u0432\u043B\u0435\u043D\u0438\u0435 \u0437\u0430\u043F\u0438\u0441\u0435\u0439 \u0447\u0430\u0441\u043E\u0432 \u0432 \u0431\u0434 \u0434\u043B\u044F \u043F\u0440\u043E\u0434\u0430\u0432\u0446\u0430.cs",
+              "ToolTip": "C:\\Users\\ACER\\Desktop\\WFA_for_WristWatchesSellingShop\\\u041F\u0440\u0435\u0434\u0441\u0442\u0430\u0432\u043B\u0435\u043D\u0438\u0435 \u0437\u0430\u043F\u0438\u0441\u0435\u0439 \u0447\u0430\u0441\u043E\u0432 \u0432 \u0431\u0434 \u0434\u043B\u044F \u043F\u0440\u043E\u0434\u0430\u0432\u0446\u0430.cs",
+              "RelativeToolTip": "\u041F\u0440\u0435\u0434\u0441\u0442\u0430\u0432\u043B\u0435\u043D\u0438\u0435 \u0437\u0430\u043F\u0438\u0441\u0435\u0439 \u0447\u0430\u0441\u043E\u0432 \u0432 \u0431\u0434 \u0434\u043B\u044F \u043F\u0440\u043E\u0434\u0430\u0432\u0446\u0430.cs",
+              "ViewState": "AgIAAGoAAAAAAAAAAABRwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T22:35:05.779Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "\u041E\u0444\u043E\u0440\u043C\u043B\u0435\u043D\u0438\u0435 \u0432\u043E\u0437\u0432\u0440\u0430\u0442\u0430.cs",
+              "DocumentMoniker": "C:\\Users\\ACER\\Desktop\\WFA_for_WristWatchesSellingShop\\\u041E\u0444\u043E\u0440\u043C\u043B\u0435\u043D\u0438\u0435 \u0432\u043E\u0437\u0432\u0440\u0430\u0442\u0430.cs",
+              "RelativeDocumentMoniker": "\u041E\u0444\u043E\u0440\u043C\u043B\u0435\u043D\u0438\u0435 \u0432\u043E\u0437\u0432\u0440\u0430\u0442\u0430.cs",
+              "ToolTip": "C:\\Users\\ACER\\Desktop\\WFA_for_WristWatchesSellingShop\\\u041E\u0444\u043E\u0440\u043C\u043B\u0435\u043D\u0438\u0435 \u0432\u043E\u0437\u0432\u0440\u0430\u0442\u0430.cs",
+              "RelativeToolTip": "\u041E\u0444\u043E\u0440\u043C\u043B\u0435\u043D\u0438\u0435 \u0432\u043E\u0437\u0432\u0440\u0430\u0442\u0430.cs",
+              "ViewState": "AgIAAJwAAAAAAAAAAAAswAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T22:34:27.926Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,142 @@
+C:\Users\СаралиевАХ\Desktop\WFA_for_WristWatchesSellingShop\bin\Debug\WFA_for_WristWatchesSellingShop.exe.config
+C:\Users\СаралиевАХ\Desktop\WFA_for_WristWatchesSellingShop\bin\Debug\WFA_for_WristWatchesSellingShop.exe
+C:\Users\СаралиевАХ\Desktop\WFA_for_WristWatchesSellingShop\bin\Debug\WFA_for_WristWatchesSellingShop.pdb
+C:\Users\СаралиевАХ\Desktop\WFA_for_WristWatchesSellingShop\obj\Debug\WFA_for_WristWatchesSellingShop.csproj.AssemblyReference.cache
+C:\Users\СаралиевАХ\Desktop\WFA_for_WristWatchesSellingShop\obj\Debug\WFA_for_WristWatchesSellingShop.Form1.resources
+C:\Users\СаралиевАХ\Desktop\WFA_for_WristWatchesSellingShop\obj\Debug\WFA_for_WristWatchesSellingShop.Properties.Resources.resources
+C:\Users\СаралиевАХ\Desktop\WFA_for_WristWatchesSellingShop\obj\Debug\WFA_for_WristWatchesSellingShop.csproj.GenerateResource.cache
+C:\Users\СаралиевАХ\Desktop\WFA_for_WristWatchesSellingShop\obj\Debug\WFA_for_WristWatchesSellingShop.csproj.CoreCompileInputs.cache
+C:\Users\СаралиевАХ\Desktop\WFA_for_WristWatchesSellingShop\obj\Debug\WFA_for_WristWatchesSellingShop.exe
+C:\Users\СаралиевАХ\Desktop\WFA_for_WristWatchesSellingShop\obj\Debug\WFA_for_WristWatchesSellingShop.pdb
+C:\Users\СаралиевАХ\Desktop\WFA_for_WristWatchesSellingShop\obj\Debug\WFA_for_WristWatchesSellingShop.exe.config
+C:\Users\СаралиевАХ\Desktop\WFA_for_WristWatchesSellingShop\obj\Debug\WFA_for_WristWatchesSellingShop.Form2.resources
+C:\Users\СаралиевАХ\Desktop\WFA_for_WristWatchesSellingShop\obj\Debug\WFA_for_WristWatchesSellingShop.Form3.resources
+C:\Users\СаралиевАХ\Desktop\WFA_for_WristWatchesSellingShop\obj\Debug\WFA_for_WristWatchesSellingShop.Form4.resources
+C:\Users\СаралиевАХ\Desktop\WFA_for_WristWatchesSellingShop\obj\Debug\WFA_for_WristWatchesSellingShop.Form5.resources
+C:\Users\СаралиевАХ\Desktop\WFA_for_WristWatchesSellingShop\obj\Debug\WFA_for_WristWatchesSellingShop.Form6.resources
+C:\Users\СаралиевАХ\Desktop\WFA_for_WristWatchesSellingShop\obj\Debug\WFA_for_WristWatchesSellingShop.Form7.resources
+C:\Users\СаралиевАХ\Desktop\WFA_for_WristWatchesSellingShop\obj\Debug\WFA_for_WristWatchesSellingShop.Form8.resources
+C:\Users\СаралиевАХ\Desktop\WFA_for_WristWatchesSellingShop\obj\Debug\WFA_for_WristWatchesSellingShop.Form9.resources
+C:\Users\СаралиевАХ\Новая папка\Программы\WFA_for_WristWatchesSellingShop\bin\Debug\WFA_for_WristWatchesSellingShop.exe.config
+C:\Users\СаралиевАХ\Новая папка\Программы\WFA_for_WristWatchesSellingShop\bin\Debug\WFA_for_WristWatchesSellingShop.exe
+C:\Users\СаралиевАХ\Новая папка\Программы\WFA_for_WristWatchesSellingShop\bin\Debug\WFA_for_WristWatchesSellingShop.pdb
+C:\Users\СаралиевАХ\Новая папка\Программы\WFA_for_WristWatchesSellingShop\obj\Debug\WFA_for_WristWatchesSellingShop.csproj.AssemblyReference.cache
+C:\Users\СаралиевАХ\Новая папка\Программы\WFA_for_WristWatchesSellingShop\obj\Debug\WFA_for_WristWatchesSellingShop.exe.config
+C:\Users\СаралиевАХ\Новая папка\Программы\WFA_for_WristWatchesSellingShop\obj\Debug\WFA_for_WristWatchesSellingShop.Авторизация.resources
+C:\Users\СаралиевАХ\Новая папка\Программы\WFA_for_WristWatchesSellingShop\obj\Debug\WFA_for_WristWatchesSellingShop.Form11.resources
+C:\Users\СаралиевАХ\Новая папка\Программы\WFA_for_WristWatchesSellingShop\obj\Debug\WFA_for_WristWatchesSellingShop.Form2.resources
+C:\Users\СаралиевАХ\Новая папка\Программы\WFA_for_WristWatchesSellingShop\obj\Debug\WFA_for_WristWatchesSellingShop.Form3.resources
+C:\Users\СаралиевАХ\Новая папка\Программы\WFA_for_WristWatchesSellingShop\obj\Debug\WFA_for_WristWatchesSellingShop.Form4.resources
+C:\Users\СаралиевАХ\Новая папка\Программы\WFA_for_WristWatchesSellingShop\obj\Debug\WFA_for_WristWatchesSellingShop.Form5.resources
+C:\Users\СаралиевАХ\Новая папка\Программы\WFA_for_WristWatchesSellingShop\obj\Debug\WFA_for_WristWatchesSellingShop.Form6.resources
+C:\Users\СаралиевАХ\Новая папка\Программы\WFA_for_WristWatchesSellingShop\obj\Debug\WFA_for_WristWatchesSellingShop.Form7.resources
+C:\Users\СаралиевАХ\Новая папка\Программы\WFA_for_WristWatchesSellingShop\obj\Debug\WFA_for_WristWatchesSellingShop.Form8.resources
+C:\Users\СаралиевАХ\Новая папка\Программы\WFA_for_WristWatchesSellingShop\obj\Debug\WFA_for_WristWatchesSellingShop.Properties.Resources.resources
+C:\Users\СаралиевАХ\Новая папка\Программы\WFA_for_WristWatchesSellingShop\obj\Debug\WFA_for_WristWatchesSellingShop.Создание_отчётов.resources
+C:\Users\СаралиевАХ\Новая папка\Программы\WFA_for_WristWatchesSellingShop\obj\Debug\WFA_for_WristWatchesSellingShop.Фиксация_новых_поставок_часов.resources
+C:\Users\СаралиевАХ\Новая папка\Программы\WFA_for_WristWatchesSellingShop\obj\Debug\WFA_for_WristWatchesSellingShop.csproj.GenerateResource.cache
+C:\Users\СаралиевАХ\Новая папка\Программы\WFA_for_WristWatchesSellingShop\obj\Debug\WFA_for_WristWatchesSellingShop.csproj.CoreCompileInputs.cache
+C:\Users\СаралиевАХ\Новая папка\Программы\WFA_for_WristWatchesSellingShop\obj\Debug\WFA_for_WristWatchesSellingShop.exe
+C:\Users\СаралиевАХ\Новая папка\Программы\WFA_for_WristWatchesSellingShop\obj\Debug\WFA_for_WristWatchesSellingShop.pdb
+C:\Users\User\Desktop\WFA_for_WristWatchesSellingShop\bin\Debug\WFA_for_WristWatchesSellingShop.exe.config
+C:\Users\User\Desktop\WFA_for_WristWatchesSellingShop\bin\Debug\WFA_for_WristWatchesSellingShop.exe
+C:\Users\User\Desktop\WFA_for_WristWatchesSellingShop\bin\Debug\WFA_for_WristWatchesSellingShop.pdb
+C:\Users\User\Desktop\WFA_for_WristWatchesSellingShop\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\User\Desktop\WFA_for_WristWatchesSellingShop\bin\Debug\Microsoft.Bcl.HashCode.dll
+C:\Users\User\Desktop\WFA_for_WristWatchesSellingShop\bin\Debug\Npgsql.dll
+C:\Users\User\Desktop\WFA_for_WristWatchesSellingShop\bin\Debug\System.Buffers.dll
+C:\Users\User\Desktop\WFA_for_WristWatchesSellingShop\bin\Debug\System.Collections.Immutable.dll
+C:\Users\User\Desktop\WFA_for_WristWatchesSellingShop\bin\Debug\System.Diagnostics.DiagnosticSource.dll
+C:\Users\User\Desktop\WFA_for_WristWatchesSellingShop\bin\Debug\System.Memory.dll
+C:\Users\User\Desktop\WFA_for_WristWatchesSellingShop\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\User\Desktop\WFA_for_WristWatchesSellingShop\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\User\Desktop\WFA_for_WristWatchesSellingShop\bin\Debug\System.Text.Encodings.Web.dll
+C:\Users\User\Desktop\WFA_for_WristWatchesSellingShop\bin\Debug\System.Text.Json.dll
+C:\Users\User\Desktop\WFA_for_WristWatchesSellingShop\bin\Debug\System.Threading.Channels.dll
+C:\Users\User\Desktop\WFA_for_WristWatchesSellingShop\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\User\Desktop\WFA_for_WristWatchesSellingShop\bin\Debug\System.ValueTuple.dll
+C:\Users\User\Desktop\WFA_for_WristWatchesSellingShop\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\User\Desktop\WFA_for_WristWatchesSellingShop\bin\Debug\Microsoft.Bcl.HashCode.xml
+C:\Users\User\Desktop\WFA_for_WristWatchesSellingShop\bin\Debug\Npgsql.xml
+C:\Users\User\Desktop\WFA_for_WristWatchesSellingShop\bin\Debug\System.Buffers.xml
+C:\Users\User\Desktop\WFA_for_WristWatchesSellingShop\bin\Debug\System.Collections.Immutable.xml
+C:\Users\User\Desktop\WFA_for_WristWatchesSellingShop\bin\Debug\System.Diagnostics.DiagnosticSource.xml
+C:\Users\User\Desktop\WFA_for_WristWatchesSellingShop\bin\Debug\System.Memory.xml
+C:\Users\User\Desktop\WFA_for_WristWatchesSellingShop\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\User\Desktop\WFA_for_WristWatchesSellingShop\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\User\Desktop\WFA_for_WristWatchesSellingShop\bin\Debug\System.Text.Encodings.Web.xml
+C:\Users\User\Desktop\WFA_for_WristWatchesSellingShop\bin\Debug\System.Text.Json.xml
+C:\Users\User\Desktop\WFA_for_WristWatchesSellingShop\bin\Debug\System.Threading.Channels.xml
+C:\Users\User\Desktop\WFA_for_WristWatchesSellingShop\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\User\Desktop\WFA_for_WristWatchesSellingShop\bin\Debug\System.ValueTuple.xml
+C:\Users\User\Desktop\WFA_for_WristWatchesSellingShop\obj\Debug\WFA_for_WristWatchesSellingShop.csproj.AssemblyReference.cache
+C:\Users\User\Desktop\WFA_for_WristWatchesSellingShop\obj\Debug\WFA_for_WristWatchesSellingShop.Авторизация.resources
+C:\Users\User\Desktop\WFA_for_WristWatchesSellingShop\obj\Debug\WFA_for_WristWatchesSellingShop.Form11.resources
+C:\Users\User\Desktop\WFA_for_WristWatchesSellingShop\obj\Debug\WFA_for_WristWatchesSellingShop.Form2.resources
+C:\Users\User\Desktop\WFA_for_WristWatchesSellingShop\obj\Debug\WFA_for_WristWatchesSellingShop.Form3.resources
+C:\Users\User\Desktop\WFA_for_WristWatchesSellingShop\obj\Debug\WFA_for_WristWatchesSellingShop.Form4.resources
+C:\Users\User\Desktop\WFA_for_WristWatchesSellingShop\obj\Debug\WFA_for_WristWatchesSellingShop.Form5.resources
+C:\Users\User\Desktop\WFA_for_WristWatchesSellingShop\obj\Debug\WFA_for_WristWatchesSellingShop.Form6.resources
+C:\Users\User\Desktop\WFA_for_WristWatchesSellingShop\obj\Debug\WFA_for_WristWatchesSellingShop.Form7.resources
+C:\Users\User\Desktop\WFA_for_WristWatchesSellingShop\obj\Debug\WFA_for_WristWatchesSellingShop.Form8.resources
+C:\Users\User\Desktop\WFA_for_WristWatchesSellingShop\obj\Debug\WFA_for_WristWatchesSellingShop.Properties.Resources.resources
+C:\Users\User\Desktop\WFA_for_WristWatchesSellingShop\obj\Debug\WFA_for_WristWatchesSellingShop.Создание_отчётов.resources
+C:\Users\User\Desktop\WFA_for_WristWatchesSellingShop\obj\Debug\WFA_for_WristWatchesSellingShop.Фиксация_новых_поставок_часов.resources
+C:\Users\User\Desktop\WFA_for_WristWatchesSellingShop\obj\Debug\WFA_for_WristWatchesSellingShop.csproj.GenerateResource.cache
+C:\Users\User\Desktop\WFA_for_WristWatchesSellingShop\obj\Debug\WFA_for_WristWatchesSellingShop.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\WFA_for_WristWatchesSellingShop\obj\Debug\WFA_for_.BC1D3CA0.Up2Date
+C:\Users\User\Desktop\WFA_for_WristWatchesSellingShop\obj\Debug\WFA_for_WristWatchesSellingShop.exe
+C:\Users\User\Desktop\WFA_for_WristWatchesSellingShop\obj\Debug\WFA_for_WristWatchesSellingShop.pdb
+C:\Users\User\Desktop\WFA_for_WristWatchesSellingShop\obj\Debug\WFA_for_WristWatchesSellingShop.csproj.SuggestedBindingRedirects.cache
+C:\Users\User\Desktop\WFA_for_WristWatchesSellingShop\obj\Debug\WFA_for_WristWatchesSellingShop.exe.config
+C:\Users\ACER\Desktop\WFA_for_WristWatchesSellingShop\bin\Debug\WFA_for_WristWatchesSellingShop.exe.config
+C:\Users\ACER\Desktop\WFA_for_WristWatchesSellingShop\bin\Debug\WFA_for_WristWatchesSellingShop.exe
+C:\Users\ACER\Desktop\WFA_for_WristWatchesSellingShop\bin\Debug\WFA_for_WristWatchesSellingShop.pdb
+C:\Users\ACER\Desktop\WFA_for_WristWatchesSellingShop\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\ACER\Desktop\WFA_for_WristWatchesSellingShop\bin\Debug\Microsoft.Bcl.HashCode.dll
+C:\Users\ACER\Desktop\WFA_for_WristWatchesSellingShop\bin\Debug\Npgsql.dll
+C:\Users\ACER\Desktop\WFA_for_WristWatchesSellingShop\bin\Debug\System.Buffers.dll
+C:\Users\ACER\Desktop\WFA_for_WristWatchesSellingShop\bin\Debug\System.Collections.Immutable.dll
+C:\Users\ACER\Desktop\WFA_for_WristWatchesSellingShop\bin\Debug\System.Diagnostics.DiagnosticSource.dll
+C:\Users\ACER\Desktop\WFA_for_WristWatchesSellingShop\bin\Debug\System.Memory.dll
+C:\Users\ACER\Desktop\WFA_for_WristWatchesSellingShop\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\ACER\Desktop\WFA_for_WristWatchesSellingShop\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\ACER\Desktop\WFA_for_WristWatchesSellingShop\bin\Debug\System.Text.Encodings.Web.dll
+C:\Users\ACER\Desktop\WFA_for_WristWatchesSellingShop\bin\Debug\System.Text.Json.dll
+C:\Users\ACER\Desktop\WFA_for_WristWatchesSellingShop\bin\Debug\System.Threading.Channels.dll
+C:\Users\ACER\Desktop\WFA_for_WristWatchesSellingShop\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\ACER\Desktop\WFA_for_WristWatchesSellingShop\bin\Debug\System.ValueTuple.dll
+C:\Users\ACER\Desktop\WFA_for_WristWatchesSellingShop\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\ACER\Desktop\WFA_for_WristWatchesSellingShop\bin\Debug\Microsoft.Bcl.HashCode.xml
+C:\Users\ACER\Desktop\WFA_for_WristWatchesSellingShop\bin\Debug\Npgsql.xml
+C:\Users\ACER\Desktop\WFA_for_WristWatchesSellingShop\bin\Debug\System.Buffers.xml
+C:\Users\ACER\Desktop\WFA_for_WristWatchesSellingShop\bin\Debug\System.Collections.Immutable.xml
+C:\Users\ACER\Desktop\WFA_for_WristWatchesSellingShop\bin\Debug\System.Diagnostics.DiagnosticSource.xml
+C:\Users\ACER\Desktop\WFA_for_WristWatchesSellingShop\bin\Debug\System.Memory.xml
+C:\Users\ACER\Desktop\WFA_for_WristWatchesSellingShop\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\ACER\Desktop\WFA_for_WristWatchesSellingShop\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\ACER\Desktop\WFA_for_WristWatchesSellingShop\bin\Debug\System.Text.Encodings.Web.xml
+C:\Users\ACER\Desktop\WFA_for_WristWatchesSellingShop\bin\Debug\System.Text.Json.xml
+C:\Users\ACER\Desktop\WFA_for_WristWatchesSellingShop\bin\Debug\System.Threading.Channels.xml
+C:\Users\ACER\Desktop\WFA_for_WristWatchesSellingShop\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\ACER\Desktop\WFA_for_WristWatchesSellingShop\bin\Debug\System.ValueTuple.xml
+C:\Users\ACER\Desktop\WFA_for_WristWatchesSellingShop\obj\Debug\WFA_for_WristWatchesSellingShop.csproj.AssemblyReference.cache
+C:\Users\ACER\Desktop\WFA_for_WristWatchesSellingShop\obj\Debug\WFA_for_WristWatchesSellingShop.csproj.SuggestedBindingRedirects.cache
+C:\Users\ACER\Desktop\WFA_for_WristWatchesSellingShop\obj\Debug\WFA_for_WristWatchesSellingShop.exe.config
+C:\Users\ACER\Desktop\WFA_for_WristWatchesSellingShop\obj\Debug\WFA_for_WristWatchesSellingShop.Авторизация.resources
+C:\Users\ACER\Desktop\WFA_for_WristWatchesSellingShop\obj\Debug\WFA_for_WristWatchesSellingShop.Form11.resources
+C:\Users\ACER\Desktop\WFA_for_WristWatchesSellingShop\obj\Debug\WFA_for_WristWatchesSellingShop.Form2.resources
+C:\Users\ACER\Desktop\WFA_for_WristWatchesSellingShop\obj\Debug\WFA_for_WristWatchesSellingShop.Form3.resources
+C:\Users\ACER\Desktop\WFA_for_WristWatchesSellingShop\obj\Debug\WFA_for_WristWatchesSellingShop.Form4.resources
+C:\Users\ACER\Desktop\WFA_for_WristWatchesSellingShop\obj\Debug\WFA_for_WristWatchesSellingShop.Form5.resources
+C:\Users\ACER\Desktop\WFA_for_WristWatchesSellingShop\obj\Debug\WFA_for_WristWatchesSellingShop.Form6.resources
+C:\Users\ACER\Desktop\WFA_for_WristWatchesSellingShop\obj\Debug\WFA_for_WristWatchesSellingShop.Form7.resources
+C:\Users\ACER\Desktop\WFA_for_WristWatchesSellingShop\obj\Debug\WFA_for_WristWatchesSellingShop.Form8.resources
+C:\Users\ACER\Desktop\WFA_for_WristWatchesSellingShop\obj\Debug\WFA_for_WristWatchesSellingShop.Properties.Resources.resources
+C:\Users\ACER\Desktop\WFA_for_WristWatchesSellingShop\obj\Debug\WFA_for_WristWatchesSellingShop.Создание_отчётов.resources
+C:\Users\ACER\Desktop\WFA_for_WristWatchesSellingShop\obj\Debug\WFA_for_WristWatchesSellingShop.Фиксация_новых_поставок_часов.resources
+C:\Users\ACER\Desktop\WFA_for_WristWatchesSellingShop\obj\Debug\WFA_for_WristWatchesSellingShop.csproj.GenerateResource.cache
+C:\Users\ACER\Desktop\WFA_for_WristWatchesSellingShop\obj\Debug\WFA_for_WristWatchesSellingShop.csproj.CoreCompileInputs.cache
+C:\Users\ACER\Desktop\WFA_for_WristWatchesSellingShop\obj\Debug\WFA_for_.BC1D3CA0.Up2Date
+C:\Users\ACER\Desktop\WFA_for_WristWatchesSellingShop\obj\Debug\WFA_for_WristWatchesSellingShop.exe
+C:\Users\ACER\Desktop\WFA_for_WristWatchesSellingShop\obj\Debug\WFA_for_WristWatchesSellingShop.pdb

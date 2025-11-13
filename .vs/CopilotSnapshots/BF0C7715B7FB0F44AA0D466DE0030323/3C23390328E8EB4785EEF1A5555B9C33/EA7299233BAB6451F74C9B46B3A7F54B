@@ -1,0 +1,87 @@
+﻿using System;
+using System.Collections.Generic;
+using System.ComponentModel;
+using System.Data;
+using System.Drawing;
+using System.Linq;
+using System.Runtime.InteropServices;
+using System.Text;
+using System.Threading.Tasks;
+using System.Windows.Forms;
+
+namespace WFA_for_WristWatchesSellingShop
+{
+    public partial class Авторизация : Form
+    {
+        public Авторизация()
+        {
+            InitializeComponent();
+        }
+
+        private void textBox1_TextChanged(object sender, EventArgs e)
+        {
+
+        }
+
+        private void label2_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void Form1_Load(object sender, EventArgs e)
+        {
+            
+        }
+
+        private void button1_Click(object sender, EventArgs e)
+        {
+            string login;
+            string password;
+            bool flag = true;
+            if (listBox1.SelectedIndex == -1)
+            {
+                MessageBox.Show("Выберите себя в списке сотрудников!");
+            }
+            else
+            {
+                login = listBox1.SelectedItem.ToString();
+                // Открывается бд - находиться сотрудник по логину - просматривается должность - выдаются соответствующие права доступа
+                if (login == "Администратор")
+                {
+                    flag = true;
+                }
+                else flag = false;
+                password = textBox1.Text.Trim();
+                if (password != "1") // В будущем введённый пароль будет сравниваться с паролем работника, который(пароль) храниться в бд
+                {
+                    MessageBox.Show("Неправильный пароль!");
+                }
+                else
+                {
+                    this.Hide(); 
+                    switch (flag)
+                    {
+                        case false:
+                            Form2 f2 = new Form2(login);
+                            f2.Show();
+                            break;
+                        case true:
+                            Form6 f6 = new Form6();
+                            f6.Show();
+                            break;
+                        default:
+                            break;
+                    }
+                }
+            }
+        }
+        private void listBox1_SelectedIndexChanged(object sender, EventArgs e)
+        {
+
+        }
+        private void button2_Click(object sender, EventArgs e)
+        {
+            Application.Exit();
+        }
+    }
+}

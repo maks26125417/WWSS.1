@@ -1,0 +1,55 @@
+﻿using System;
+using System.Collections.Generic;
+using System.ComponentModel;
+using System.Data;
+using System.Drawing;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+using System.Windows.Forms;
+
+namespace WFA_for_WristWatchesSellingShop
+{
+    public partial class Form4 : Form
+    {
+        // Добавьте поле для хранения логина пользователя
+        private string login1;
+
+        public Form4(string login)
+        {
+            InitializeComponent();
+            login1 = login;
+        }
+
+        private void label2_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void Form4_Load(object sender, EventArgs e)
+        {
+
+        }
+
+        private void button1_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        // Измените вызовы открытия Form2:
+        private void button3_Click(object sender, EventArgs e)
+        {
+            MessageBox.Show("Новая покупка оформлена!");
+            this.Close();
+            Form2 f2 = new Form2(login1);
+            f2.Show();
+        }
+
+        private void button6_Click(object sender, EventArgs e)
+        {
+            this.Close();
+            Form2 f2 = new Form2(login1);
+            f2.Show();
+        }
+    }
+}
